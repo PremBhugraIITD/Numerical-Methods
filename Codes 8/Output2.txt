@@ -1,0 +1,18 @@
+For First set of data points, i.e., Y1:
+Through Summation Method:
+a0 = 71.061
+a1 = -1.0453
+a2 = -61.04
+Through Matrix Method:
+a0 = 71.061
+a1 = -1.0453
+a2 = -61.04
+For Second set of data points, i.e., Y2:
+Through Summation Method:
+a0 = 13.232
+a1 = -0.0796
+a2 = -11.6
+Through Matrix Method:
+a0 = 13.232
+a1 = -0.0796
+a2 = -11.6

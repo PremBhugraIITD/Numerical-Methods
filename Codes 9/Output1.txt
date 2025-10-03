@@ -1,0 +1,3 @@
+KMAX = 10.0607
+CS = 2.03719
+Growth Rate corresponding to C = 2 mg/L = 6.66584

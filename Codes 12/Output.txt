@@ -1,0 +1,146 @@
+For step sizes of 0.1:
+Through Euler Explicit Method:
+1
+0.9
+0.819
+0.751924
+0.695385
+0.647029
+0.605164
+0.568542
+0.536218
+0.507465
+0.481713
+0.458508
+0.437485
+0.418346
+0.400845
+0.384777
+0.369972
+0.356284
+0.34359
+0.331784
+0.320776
+Through Crank Nicholson Method:
+1
+0.908712
+0.832751
+0.768544
+0.713553
+0.665922
+0.624265
+0.58752
+0.554867
+0.525658
+0.499373
+0.475595
+0.453981
+0.434247
+0.416159
+0.399519
+0.384159
+0.369938
+0.356732
+0.344437
+0.332962
+Through Euler Implicit Method:
+1
+0.91608
+0.844724
+0.783359
+0.73006
+0.683362
+0.642129
+0.605469
+0.572674
+0.543171
+0.516494
+0.492262
+0.470157
+0.449915
+0.431312
+0.414159
+0.398295
+0.383582
+0.369899
+0.357144
+0.345226
+For step sizes of 0.2:
+Through Euler Explicit Method:
+1
+0.8
+0.672
+0.581683
+0.514012
+0.46117
+0.418635
+0.383584
+0.354156
+0.329071
+0.307414
+Through Crank Nicholson Method:
+1
+0.830952
+0.711308
+0.622021
+0.552774
+0.49747
+0.452268
+0.414622
+0.382779
+0.35549
+0.331841
+Through Euler Implicit Method:
+1
+0.854102
+0.743534
+0.657161
+0.58801
+0.53151
+0.484552
+0.444955
+0.411146
+0.381967
+0.356542
+For step sizes of 0.5:
+Through Euler Explicit Method:
+1
+0.5
+0.375
+0.304688
+0.25827
+Through Crank Nicholson Method:
+1
+0.645751
+0.483145
+0.38729
+0.32361
+Through Euler Implicit Method:
+1
+0.732051
+0.569746
+0.4627
+0.387588
+For step sizes of 1:
+Through Euler Explicit Method:
+1
+0
+0
+Through Crank Nicholson Method:
+1
+0.414214
+0.287189
+Through Euler Implicit Method:
+1
+0.618034
+0.431683
+For step sizes of 2:
+Through Euler Explicit Method:
+1
+-1
+Through Crank Nicholson Method:
+1
+2.32831e-010
+Through Euler Implicit Method:
+1
+0.5

@@ -1,0 +1,18 @@
+The root through Bisection method is 1.51215
+Number of iterations taken = 14
+The root through Bisection method is 0.61908
+Number of iterations taken = 14
+The root through Regula Falsi  method is 1.51213
+Number of iterations taken = 8
+The root through Regula Falsi method is 0.619051
+Number of iterations taken = 6
+The roots through Fixed Point iteration are : 0.619191   1.51195
+Number of iterations taken = 18 and 21, respecitvely.
+The root through Newton Rhapson method is 1.51213
+Number of iterations taken = 5
+The root through Newton Rhapson method is 0.619061
+Number of iterations taken = 4
+The root through Secant method is 1.51213
+Number of iterations taken = 10
+The root through Secant method is 0.619061
+Number of iterations taken = 7

@@ -1,0 +1,4 @@
+The positive real roots for the polynomial are:
+2
+The positive real roots for the polynomial are:
+0.5

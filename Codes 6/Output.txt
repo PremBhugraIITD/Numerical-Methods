@@ -1,0 +1,5 @@
+The solutions are:
+0.866025
+0.5
+1.73205
+Number of iterations taken = 5

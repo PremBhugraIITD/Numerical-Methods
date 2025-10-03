@@ -1,0 +1,18 @@
+For y as dependent variable:
+Through Summation Method:
+a0 = 0.0714286
+a1 = 0.839286
+Correlation Coefficient = r = 0.931836
+Through Matrix Method:
+a0 = 0.0714286
+a1 = 0.839286
+Correlation Coefficient = r = 0.931836
+For x as dependent variable:
+Through Summation Method:
+b0 = 0.45283
+b1 = 1.03459
+Correlation Coefficient = r = 0.931836
+Through Matrix Method:
+b0 = 0.45283
+b1 = 1.03459
+Correlation Coefficient = r = 0.931836
